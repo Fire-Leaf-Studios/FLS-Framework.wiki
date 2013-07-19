@@ -35,4 +35,4 @@ and you will also need to create a main method
         game.start();
     }
 
-Upon running the current code 
+Upon running the current code, you should see a window appear like so
