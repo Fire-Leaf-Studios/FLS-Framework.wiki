@@ -27,6 +27,7 @@ and you will also need to create a main method
         X game = new X();
         JFrame frame = new JFrame(game.title);
         frame.add(game);
+        frame.setResizable(false);
         frame.pack();
         frame.setDefaultCloseOperation(3);
         frame.setVisible(true);
