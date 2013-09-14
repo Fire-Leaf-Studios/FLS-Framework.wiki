@@ -35,4 +35,8 @@ and you will also need to create a main method
         game.start();
     }
 
-Upon running the current code, you should see a window appear like so
+Upon running the current code, you should see a window appear like 
+
+![Alt text](https://dl-web.dropbox.com/get/Engine/screenShots/Screen1.png?w=AADQuNtArws2iGSfPC_NRL4V9loNcGMJmPuDqrlDUrj8Xw "First time opening")
+
+Now you are ready to start using the 2D Box Engine to make games.
