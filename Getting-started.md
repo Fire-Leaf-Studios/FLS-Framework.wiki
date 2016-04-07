@@ -1,7 +1,7 @@
 To start using the 2D Box Engine you will need to have the following things
 * The engine jar
 * Java 1.6 or above
- and an IDE
+* JInput natives [from here](http://ci.newdawnsoftware.com/job/JInput/lastBuild/artifact/dist/*zip*/dist.zip)
 
 now you need the add the jar to your project:
 
