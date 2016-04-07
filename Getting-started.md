@@ -23,6 +23,10 @@ and extend Init like so
 
 and you will also need to create a main method
 
+     public X (){
+
+     }
+
      public static void main(String[] args) {
         X game = new X("Window Title", Window Width, Window Height);
         game.start();
