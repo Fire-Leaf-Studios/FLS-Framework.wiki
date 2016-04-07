@@ -24,15 +24,7 @@ and extend Init like so
 and you will also need to create a main method
 
      public static void main(String[] args) {
-        X game = new X();
-        JFrame frame = new JFrame(game.title);
-        frame.add(game);
-        frame.setResizable(false);
-        frame.pack();
-        frame.setDefaultCloseOperation(3);
-        frame.setVisible(true);
-        frame.setLocationRelativeTo(null);
-
+        X game = new X("Window Title", Window Width, Window Height);
         game.start();
     }
 
