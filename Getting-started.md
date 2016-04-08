@@ -16,24 +16,36 @@ once you have all of those things you can continue
 
 
 The most important thing to do now is to create a class
-and extend Init like so
+and extend Init like so.
 
-`    public class X extends Init`
+```Java
+public class X extends Init{
 
 
-and you will also need to create a main method
+}
+```
 
-     public X (){
+Now that you have done that, you can start to create the kind of project your after.
 
-     }
+```Java
 
-     public static void main(String[] args) {
-        X game = new X("Window Title", Window Width, Window Height);
-        game.start();
-    }
+public class X extends Init{
+  public X(){
+    super("Window title", Window width, Window height);
+    start();
+  }
+}
+ ```
 
-Upon running the current code, you should see a window appear like 
+ The 'super' that we called will handle all of the window creation and naming for us.
+ Then we have the start function this can be called at the end of all of this initialisation or in the 'main' function wherever suites you best.
 
-![Alt text](https://dl-web.dropbox.com/get/Engine/screenShots/Screen1.png?w=AADQuNtArws2iGSfPC_NRL4V9loNcGMJmPuDqrlDUrj8Xw "First time opening")
+ With all of that in place there is just one thing left to do create the 'main' function.
 
-Now you are ready to start using the 2D Box Engine to make games.
+ ```Java
+public static void main(String[]  args){
+  X x = new X();
+}
+ ```
+
+ Tada. If you run this now you should just get a small splash screen stating the current version of the frame work and then a black screen stating "You need to set a screen before this will work", this is something that we will cover later but at the moment you have enough to read everything else.
