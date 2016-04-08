@@ -6,7 +6,7 @@ What would you like to know about
 * [Getting started](https://github.com/h2n0/Game-Engine/wiki/Getting-started)
 * [Custom Screens](https://github.com/h2n0/Game-Engine/wiki/Custom-Screens)
 * [Using input](https://github.com/h2n0/Game-Engine/wiki/Using-Input)
-* [Draing to the screen](https://github.com/h2n0/Game-Engine/wiki/Grpahics.md)
+* [Drawing to the screen](https://github.com/h2n0/Game-Engine/wiki/Graphics.md)
 
 ## Intermediate
 
